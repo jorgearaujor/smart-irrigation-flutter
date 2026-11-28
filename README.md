@@ -7,17 +7,6 @@ para um aplicativo Flutter que consome a API REST publicada em
 > **Requisito do trabalho:** desenvolver um app que consuma uma API e realize um CRUD, aplicando os conceitos
 > vistos em sala, em especial abas, listas, estado (Provider), MVVM e validação.
 
-## Login de teste
-
-| E-mail | Senha | Perfil |
-|---|---|---|
-| `admin@gmail.com` | `123456` | Administrador |
-
-Os campos da tela de login já vêm preenchidos com esse usuário; basta clicar em **Entrar**.
-
-- **Administrador:** pode cadastrar culturas, editar a configuração e enviar comandos ao dispositivo.
-- **Visualizador:** apenas consulta os dados (botões de ação ficam desabilitados).
-
 ## Pré-requisitos
 
 - Flutter SDK 3.x (Dart 3.8 ou superior)
